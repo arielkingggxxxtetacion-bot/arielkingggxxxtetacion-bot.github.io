@@ -214,6 +214,14 @@ body.bfm .note,body.bfm .hint,body.bfm .desc{color:#ddd}
 #bf.hnk .menorah{display:block}
 #bf.hnk b{font-size:24px}#bf.hnk em{margin-top:4px;padding-top:4px}
 body.hnkon .enter{margin-top:104px}
+#bf .bdsvg{display:none;position:absolute;right:6px;left:auto;top:-70px;width:120px;height:78px;overflow:visible;filter:drop-shadow(0 4px 6px rgba(0,0,0,.4))}
+#bf.bd .bdsvg{display:block}
+#bf .bl{animation:bob2 2.4s ease-in-out infinite;transform-box:fill-box}
+@keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+#bf.bd{top:47%;padding:8px 14px 8px 12px;background:linear-gradient(160deg,#A8217F,#E0508F 70%,#FF8AB0);border-color:#FFE27A;box-shadow:0 8px 28px rgba(168,33,127,.5),0 0 22px rgba(255,226,122,.35);overflow:visible}
+#bf.bd b{font-size:24px}#bf.bd em{margin-top:4px;padding-top:4px}#bf.bd small,#bf.bd em{color:#FFF3B0}
+body.bdon .enter{margin-top:104px}
+
 @media (min-width:700px){.shareUp{position:fixed;left:18px;top:50%;bottom:auto;margin-top:-23px}}
 @keyframes flk{0%,100%{transform:scale(1,1) translateY(0)}35%{transform:scale(.88,1.12) translateY(-1px)}70%{transform:scale(1.08,.94) translateY(0)}}
 #bf .fl{transform-box:fill-box;transform-origin:50% 100%;animation:flk 1.1s ease-in-out infinite}
@@ -532,7 +540,23 @@ body.hnkon .enter{margin-top:104px}
   </main>
 </div>
 
-<div id="bf" aria-label="מבצע"><svg class="menorah" viewBox="-12 -16 264 170" aria-hidden="true"><defs>
+<div id="bf" aria-label="מבצע"><svg class="bdsvg" viewBox="0 0 200 130" aria-hidden="true"><defs>
+<radialGradient id="bR" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FF9AA8"/><stop offset=".6" stop-color="#E6304A"/><stop offset="1" stop-color="#A5162C"/></radialGradient>
+<radialGradient id="bY" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFF3A0"/><stop offset=".6" stop-color="#FFC81E"/><stop offset="1" stop-color="#C98A00"/></radialGradient>
+<radialGradient id="bB" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#A8D8FF"/><stop offset=".6" stop-color="#2F8DF0"/><stop offset="1" stop-color="#14509E"/></radialGradient>
+<radialGradient id="bG" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#B8F5C8"/><stop offset=".6" stop-color="#2FCB66"/><stop offset="1" stop-color="#127A3A"/></radialGradient>
+<linearGradient id="bC1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB6D2"/><stop offset="1" stop-color="#E8709F"/></linearGradient>
+<linearGradient id="bC2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE3F0"/><stop offset="1" stop-color="#F7A8C8"/></linearGradient>
+<radialGradient id="bF" cx=".5" cy=".7" r=".6"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#FFE58A"/><stop offset=".8" stop-color="#FF9F1A"/><stop offset="1" stop-color="#FF6A00" stop-opacity="0"/></radialGradient></defs>
+<g fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.3"><path d="M38 62Q60 78 100 78"/><path d="M74 40Q82 62 100 78"/><path d="M126 40Q118 62 100 78"/><path d="M162 62Q140 78 100 78"/></g>
+<g class="bl" style="animation-delay:0s"><ellipse cx="38" cy="40" rx="19" ry="23" fill="url(#bR)"/><path d="M38 63l-3 5h6z" fill="#A5162C"/><ellipse cx="31" cy="31" rx="4" ry="7" fill="#fff" opacity=".55" transform="rotate(25 31 31)"/></g>
+<g class="bl" style="animation-delay:.5s"><ellipse cx="74" cy="17" rx="18" ry="22" fill="url(#bB)"/><path d="M74 39l-3 5h6z" fill="#14509E"/><ellipse cx="67" cy="9" rx="4" ry="7" fill="#fff" opacity=".55" transform="rotate(25 67 9)"/></g>
+<g class="bl" style="animation-delay:1s"><ellipse cx="126" cy="17" rx="18" ry="22" fill="url(#bG)"/><path d="M126 39l-3 5h6z" fill="#127A3A"/><ellipse cx="119" cy="9" rx="4" ry="7" fill="#fff" opacity=".55" transform="rotate(25 119 9)"/></g>
+<g class="bl" style="animation-delay:1.5s"><ellipse cx="162" cy="40" rx="19" ry="23" fill="url(#bY)"/><path d="M162 63l-3 5h6z" fill="#C98A00"/><ellipse cx="155" cy="31" rx="4" ry="7" fill="#fff" opacity=".55" transform="rotate(25 155 31)"/></g>
+<rect x="56" y="100" width="88" height="28" rx="7" fill="url(#bC1)"/><path d="M56 108q6 8 11 0t11 0 11 0 11 0 11 0 11 0 11 0 11 0v-3q0-5-5-5H61q-5 0-5 5z" fill="#fff"/><g fill="#FFD54A"><circle cx="70" cy="118" r="2.4"/><circle cx="88" cy="121" r="2.4"/><circle cx="106" cy="118" r="2.4"/><circle cx="124" cy="121" r="2.4"/></g>
+<rect x="72" y="82" width="56" height="20" rx="6" fill="url(#bC2)"/><path d="M72 88q5 7 9 0t9 0 9 0 9 0 9 0 9 0 2 0v-2q0-4-4-4H76q-4 0-4 4z" fill="#fff"/>
+<g><rect x="86" y="68" width="4" height="15" rx="1" fill="#6FA8FF"/><rect x="98" y="68" width="4" height="15" rx="1" fill="#FF6FA0"/><rect x="110" y="68" width="4" height="15" rx="1" fill="#FFD54A"/></g>
+<g class="fl" style="animation-delay:.0s"><path d="M88 55c5 6 4 11 0 12c-4-1-5-6 0-12z" fill="url(#bF)"/></g><g class="fl" style="animation-delay:.2s"><path d="M100 55c5 6 4 11 0 12c-4-1-5-6 0-12z" fill="url(#bF)"/></g><g class="fl" style="animation-delay:.4s"><path d="M112 55c5 6 4 11 0 12c-4-1-5-6 0-12z" fill="url(#bF)"/></g></svg><svg class="menorah" viewBox="-12 -16 264 170" aria-hidden="true"><defs>
 <linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF4B8"/><stop offset=".35" stop-color="#F2C230"/><stop offset=".7" stop-color="#B8860B"/><stop offset="1" stop-color="#F6D365"/></linearGradient>
 <linearGradient id="mgh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A5A00"/><stop offset=".4" stop-color="#FFE98A"/><stop offset=".65" stop-color="#E0A81E"/><stop offset="1" stop-color="#7A4E00"/></linearGradient>
 <linearGradient id="mc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#CDB27A"/><stop offset=".45" stop-color="#FFF8E1"/><stop offset="1" stop-color="#D9C08A"/></linearGradient>
@@ -655,7 +679,7 @@ var SAMPLES=[
 
 /* ---------- מסד נתונים (Supabase) ---------- */
 var SUPA_URL="https://pptnlrrbkepdlryyewfn.supabase.co",SUPA_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBwdG5scnJia2VwZGxyeXlld2ZuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MDA4MjUsImV4cCI6MjExMTE3NjgyNX0.7CGRTALdDS-m4UElksIYFBi8EDtWe1ya5__D9-ma6Mk";
-var BUILD="b84";
+var BUILD="b86";
 (function(){try{fetch(location.pathname+"?nc="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var BUILD="([^"]+)"/);if(m&&m[1]!==BUILD&&sessionStorage.getItem("mk_rl")!==m[1]){sessionStorage.setItem("mk_rl",m[1]);location.reload()}}).catch(function(){})}catch(e){}})();
 var products=[],loaded=false,loadErr=false,loadTry=0,CODE="",ROLE_="";
 function rpc(fn,args){
@@ -692,6 +716,7 @@ function bfClock(){
   el.textContent=z(h)+":"+z(m)+":"+z(x);var L=$("bfl");if(L)L.textContent=bfLab+(dy>0?" "+dy+" "+(dy===1?"יום":"ימים"):"");
 }
 function bfInfo(){
+  var dm=/[?&]demo=(bd|hnk)\b/.exec(location.search);if(dm){var bd=dm[1]==="bd";return {mode:"soon",top:bd?"יום הולדת לעובד":"חנוכה",big:bd?"29.12":"4.12",sub:(bd?20:30)+"% הנחה על כל האתר",t:Date.now()+5*864e5+36e5,lab:"מתחיל בעוד"}}
   var today="";try{today=new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Jerusalem"})}catch(e){}
   if(!today)return null;
   var live=null;
@@ -712,8 +737,8 @@ function updateBanner(){
     if(inf.t){bfT=inf.t;bfLab=inf.lab;$("bfl").textContent=inf.lab;$("bfc").style.display="block";bfClock();if(!bfTick)bfTick=setInterval(bfClock,1000)}else{bfT=0;$("bfc").style.display="none"}
     b.style.display="block";setTimeout(function(){b.classList.add("on")},60)}
   else{b.classList.remove("on");b.style.display="none"}
-  var th=inf?(/בלאק|black/i.test(inf.top)?"bf":/חנוכ/.test(inf.top)?"hnk":""):"";
-  b.classList.toggle("hnk",th==="hnk");document.body.classList.toggle("hnkon",th==="hnk");
+  var th=inf?(/בלאק|black/i.test(inf.top)?"bf":/חנוכ/.test(inf.top)?"hnk":/יום הולדת/.test(inf.top)?"bd":""):"";
+  b.classList.toggle("hnk",th==="hnk");b.classList.toggle("bd",th==="bd");document.body.classList.toggle("hnkon",th==="hnk");document.body.classList.toggle("bdon",th==="bd");
   var bm=!!(inf&&inf.mode==="live"&&th==="bf");
   document.body.classList.toggle("bfm",bm);
   if(bm){var pc=inf.big,tx=("BLACK FRIDAY -"+pc+" \u2605 ").repeat(12);var t=$("bfm-t");if(t&&t.textContent!==tx)t.textContent=tx+tx;var k=$("bfstkp");if(k)k.textContent="-"+pc;document.querySelectorAll(".bflpp").forEach(function(e){e.textContent="-"+pc});document.querySelectorAll(".bflp").forEach(function(e){e.textContent=String(pc).replace("%","")})}
