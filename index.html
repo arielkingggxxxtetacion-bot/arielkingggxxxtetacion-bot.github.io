@@ -679,7 +679,7 @@ var SAMPLES=[
 
 /* ---------- מסד נתונים (Supabase) ---------- */
 var SUPA_URL="https://pptnlrrbkepdlryyewfn.supabase.co",SUPA_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBwdG5scnJia2VwZGxyeXlld2ZuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MDA4MjUsImV4cCI6MjExMTE3NjgyNX0.7CGRTALdDS-m4UElksIYFBi8EDtWe1ya5__D9-ma6Mk";
-var BUILD="b86";
+var BUILD="b87";
 (function(){try{fetch(location.pathname+"?nc="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var BUILD="([^"]+)"/);if(m&&m[1]!==BUILD&&sessionStorage.getItem("mk_rl")!==m[1]){sessionStorage.setItem("mk_rl",m[1]);location.reload()}}).catch(function(){})}catch(e){}})();
 var products=[],loaded=false,loadErr=false,loadTry=0,CODE="",ROLE_="";
 function rpc(fn,args){
@@ -723,7 +723,7 @@ function bfInfo(){
   (EVENTS||[]).forEach(function(e){if(e.pct>0&&e.from<=today&&today<=e.to&&(!live||e.pct>live.pct))live=e});
   if(live)return {mode:"live",top:live.title,big:Math.max(live.pct,GLOBAL)+"%",sub:"הנחה על כל האתר",t:jlMid(live.to,1),lab:"נגמר בעוד"};
   if(GLOBAL>0)return {mode:"live",top:"מבצע",big:GLOBAL+"%",sub:"הנחה על כל האתר"};
-  var soon=null,lim=new Date(Date.now()+7*864e5).toLocaleDateString("en-CA",{timeZone:"Asia/Jerusalem"});
+  var soon=null,lim=new Date(Date.now()+5*864e5).toLocaleDateString("en-CA",{timeZone:"Asia/Jerusalem"});
   (EVENTS||[]).forEach(function(e){if(e.pct>0&&e.from>today&&e.from<=lim&&(!soon||e.from<soon.from))soon=e});
   if(soon){var a=soon.from.split("-");return {mode:"soon",top:soon.title,big:(+a[2])+"."+(+a[1]),sub:soon.pct+"% הנחה על כל האתר",t:jlMid(soon.from,0),lab:"מתחיל בעוד"}}
   return null;
