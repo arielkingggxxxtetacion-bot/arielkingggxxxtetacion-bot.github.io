@@ -13,6 +13,11 @@ button,input,select,textarea{font-family:inherit}
 
 #landing{position:relative;width:100%;height:100vh;height:100dvh;min-height:520px;overflow:hidden;background:#EAF0FB}
 #bgc{position:absolute;top:0;left:0;width:100%;height:100%;display:block}
+#sufBg{position:absolute;top:0;right:0;bottom:0;left:0;overflow:hidden;visibility:hidden;pointer-events:none;background:linear-gradient(180deg,rgba(19,56,140,.55),rgba(60,110,220,.28))}
+body.hnkon #sufBg{visibility:visible}
+#sufBg .sf{position:absolute;top:-90px;left:var(--x);width:var(--s);height:calc(var(--s)*.8);opacity:.95;animation:sufFall var(--t) linear var(--d) infinite;filter:drop-shadow(0 4px 5px rgba(0,0,0,.25))}
+@keyframes sufFall{0%{transform:translate(0,-10px) rotate(var(--r0))}100%{transform:translate(var(--dx),calc(100vh + 140px)) rotate(var(--r1))}}
+@media (prefers-reduced-motion:reduce){#sufBg .sf{animation-duration:60s}}
 .veil{position:absolute;top:0;right:0;bottom:0;left:0;background:rgba(255,255,255,.35)}
 .content{position:absolute;top:0;right:0;bottom:0;left:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:0 20px}
 .mid{flex:1;display:flex;align-items:center;justify-content:center}
@@ -385,6 +390,11 @@ body.bdon .enter{margin-top:176px}
   <div class="bfland" aria-hidden="true"><div class="bfrib r2">-<span class="bflp">50</span>%</div><div class="bfstk big b2"><small>FRIDAY</small><span class="bflpp">SALE</span></div></div>
   <canvas id="bgc" width="52" height="82" aria-hidden="true"></canvas>
   <div class="veil"></div>
+  <div id="sufBg" aria-hidden="true"><svg width="0" height="0" style="position:absolute"><defs>
+<radialGradient id="sfB" cx=".4" cy=".35" r=".85"><stop offset="0" stop-color="#F2BE78"/><stop offset=".55" stop-color="#D98A3C"/><stop offset="1" stop-color="#8E4513"/></radialGradient>
+<linearGradient id="sfBand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE3B6"/><stop offset="1" stop-color="#EDBE7C"/></linearGradient>
+<radialGradient id="sfJ" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FF8D9A"/><stop offset=".6" stop-color="#D81E3A"/><stop offset="1" stop-color="#8A0D24"/></radialGradient>
+<symbol id="sufSym" viewBox="0 0 100 80"><ellipse cx="50" cy="72" rx="40" ry="6" fill="#000" opacity=".16"/><ellipse cx="50" cy="42" rx="46" ry="32" fill="url(#sfB)"/><path d="M5 44q45 22 90 0q2-8-3-14q-42 16-84 0q-5 6-3 14z" fill="url(#sfBand)"/><ellipse cx="50" cy="26" rx="33" ry="15" fill="#fff" opacity=".93"/><g fill="#fff"><circle cx="20" cy="30" r="2.2"/><circle cx="80" cy="30" r="2.2"/><circle cx="14" cy="38" r="1.6"/><circle cx="86" cy="38" r="1.6"/><circle cx="30" cy="52" r="1.4"/><circle cx="70" cy="54" r="1.4"/></g><ellipse cx="50" cy="24" rx="9.5" ry="7.5" fill="url(#sfJ)"/><ellipse cx="46.5" cy="21" rx="3" ry="2" fill="#fff" opacity=".7"/><path d="M58 28q3 5 1 9" stroke="#C81B34" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M30 20q8-5 18-6" stroke="#E9D9C6" stroke-width="1.2" fill="none" opacity=".7"/></symbol></defs></svg></div>
   <button type="button" class="adminTop" id="toAdminTop">כניסת מנהלים</button>
   <button type="button" class="adminTop left" id="toDeputy">כניסת סגני מנהלים</button>
   <div class="content">
@@ -648,7 +658,7 @@ var SAMPLES=[
 
 /* ---------- מסד נתונים (Supabase) ---------- */
 var SUPA_URL="https://pptnlrrbkepdlryyewfn.supabase.co",SUPA_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBwdG5scnJia2VwZGxyeXlld2ZuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MDA4MjUsImV4cCI6MjExMTE3NjgyNX0.7CGRTALdDS-m4UElksIYFBi8EDtWe1ya5__D9-ma6Mk";
-var BUILD="b100";
+var BUILD="b102";
 (function(){try{fetch(location.pathname+"?nc="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var BUILD="([^"]+)"/);if(m&&m[1]!==BUILD&&sessionStorage.getItem("mk_rl")!==m[1]){sessionStorage.setItem("mk_rl",m[1]);location.reload()}}).catch(function(){})}catch(e){}})();
 var products=[],loaded=false,loadErr=false,loadTry=0,CODE="",ROLE_="";
 function rpc(fn,args){
@@ -697,6 +707,8 @@ function bfInfo(){
   if(soon){var a=soon.from.split("-");return {mode:"soon",top:soon.title,big:(+a[2])+"."+(+a[1]),sub:soon.pct+"% הנחה על כל האתר",t:jlMid(soon.from,0),lab:"מתחיל בעוד"}}
   return null;
 }
+var SUFD=false;
+function sufMake(){if(SUFD)return;var bg=$("sufBg");if(!bg)return;SUFD=true;for(var i=0;i<24;i++){var s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("class","sf");s.setAttribute("viewBox","0 0 100 80");var u=document.createElementNS("http://www.w3.org/2000/svg","use");u.setAttributeNS("http://www.w3.org/1999/xlink","href","#sufSym");u.setAttribute("href","#sufSym");s.appendChild(u);var z=46+Math.random()*52;s.style.setProperty("--x",(Math.random()*92-4)+"%");s.style.setProperty("--s",z+"px");s.style.setProperty("--t",(9+Math.random()*9).toFixed(1)+"s");s.style.setProperty("--d",(-Math.random()*16).toFixed(1)+"s");s.style.setProperty("--dx",(Math.random()*120-60).toFixed(0)+"px");var r=Math.random()*60-30;s.style.setProperty("--r0",r+"deg");s.style.setProperty("--r1",(r+(Math.random()<.5?-1:1)*(120+Math.random()*200))+"deg");bg.appendChild(s)}}
 function updateBanner(){
   var b=$("bf");if(!b)return;
   var inAdmin=$("landing").style.display==="none";
@@ -707,7 +719,7 @@ function updateBanner(){
     b.style.display="block";setTimeout(function(){b.classList.add("on")},60)}
   else{b.classList.remove("on");b.style.display="none"}
   var th=inf?(/בלאק|black/i.test(inf.top)?"bf":/חנוכ/.test(inf.top)?"hnk":/יום הולדת/.test(inf.top)?"bd":""):"";
-  b.classList.toggle("hnk",th==="hnk");b.classList.toggle("bd",th==="bd");document.body.classList.toggle("hnkon",th==="hnk");document.body.classList.toggle("bdon",th==="bd");
+  b.classList.toggle("hnk",th==="hnk");b.classList.toggle("bd",th==="bd");document.body.classList.toggle("hnkon",th==="hnk");if(th==="hnk")sufMake();document.body.classList.toggle("bdon",th==="bd");
   var bm=!!(inf&&inf.mode==="live"&&th==="bf");
   document.body.classList.toggle("bfm",bm);
   if(bm){var pc=inf.big,tx=("BLACK FRIDAY -"+pc+" \u2605 ").repeat(12);var t=$("bfm-t");if(t&&t.textContent!==tx)t.textContent=tx+tx;var k=$("bfstkp");if(k)k.textContent="-"+pc;document.querySelectorAll(".bflpp").forEach(function(e){e.textContent="-"+pc});document.querySelectorAll(".bflp").forEach(function(e){e.textContent=String(pc).replace("%","")})}
