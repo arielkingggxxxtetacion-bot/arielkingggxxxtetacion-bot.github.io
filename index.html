@@ -199,7 +199,7 @@ body.bfm .note,body.bfm .hint,body.bfm .desc{color:#ddd}
 #bf .menorah{display:none;position:absolute;right:6px;left:auto;top:-62px;width:108px;height:70px;overflow:visible;filter:drop-shadow(0 4px 6px rgba(0,0,0,.45))}
 #bf.hnk .menorah{display:block}
 #bf.hnk b{font-size:24px}#bf.hnk em{margin-top:4px;padding-top:4px}
-body.hnkon .enter{margin-top:104px}
+body.hnkon .enter{margin-top:170px}
 #bf .bdsvg{display:none;position:absolute;right:12px;left:auto;top:-77px;width:96px;height:80px;overflow:visible;filter:drop-shadow(0 4px 5px rgba(0,0,0,.4))}
 #bf .bdball,#bf .bdbunt{display:none;position:absolute}
 #bf.bd .bdball{display:block;left:6px;top:8px;width:62px;height:115px;overflow:visible}
@@ -209,7 +209,7 @@ body.hnkon .enter{margin-top:104px}
 @keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
 #bf.bd{top:47%;max-width:260px;padding:20px 14px 8px 76px;background:radial-gradient(circle at 12% 30%,#FFE27A 0 2px,transparent 3px),radial-gradient(circle at 85% 22%,#6FD0FF 0 2px,transparent 3px),radial-gradient(circle at 60% 90%,#7CF2A6 0 2px,transparent 3px),radial-gradient(circle at 38% 75%,#fff 0 1.5px,transparent 2.5px),radial-gradient(circle at 92% 62%,#FFE27A 0 2px,transparent 3px),radial-gradient(circle at 70% 48%,#FF9FC4 0 2px,transparent 3px),radial-gradient(circle at 28% 12%,#6FD0FF 0 1.5px,transparent 2.5px),radial-gradient(circle at 50% 38%,#7CF2A6 0 1.5px,transparent 2.5px),linear-gradient(160deg,#A8217F,#E0508F 70%,#FF8AB0);border-color:#FFE27A;box-shadow:0 8px 28px rgba(168,33,127,.5),0 0 22px rgba(255,226,122,.35);overflow:visible}
 #bf.bd b{font-size:24px}#bf.bd em{margin-top:4px;padding-top:4px}#bf.bd small,#bf.bd em{color:#FFF3B0}
-body.bdon .enter{margin-top:116px}
+body.bdon .enter{margin-top:176px}
 
 @media (min-width:700px){.shareUp{position:fixed;left:18px;top:50%;bottom:auto;margin-top:-23px}}
 @keyframes flk{0%,100%{transform:scale(1,1) translateY(0)}35%{transform:scale(.88,1.12) translateY(-1px)}70%{transform:scale(1.08,.94) translateY(0)}}
@@ -648,7 +648,7 @@ var SAMPLES=[
 
 /* ---------- מסד נתונים (Supabase) ---------- */
 var SUPA_URL="https://pptnlrrbkepdlryyewfn.supabase.co",SUPA_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBwdG5scnJia2VwZGxyeXlld2ZuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MDA4MjUsImV4cCI6MjExMTE3NjgyNX0.7CGRTALdDS-m4UElksIYFBi8EDtWe1ya5__D9-ma6Mk";
-var BUILD="b99";
+var BUILD="b100";
 (function(){try{fetch(location.pathname+"?nc="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var BUILD="([^"]+)"/);if(m&&m[1]!==BUILD&&sessionStorage.getItem("mk_rl")!==m[1]){sessionStorage.setItem("mk_rl",m[1]);location.reload()}}).catch(function(){})}catch(e){}})();
 var products=[],loaded=false,loadErr=false,loadTry=0,CODE="",ROLE_="";
 function rpc(fn,args){
