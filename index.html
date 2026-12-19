@@ -471,7 +471,7 @@ body.doomon .spoilBtn{display:block;min-height:44px;padding:0 16px;max-width:92v
       <p>חלום שמתגשם</p>
       <button type="button" class="shareUp" id="shareOpen" aria-label="הזמינו חברים">&#8592;</button>
     </div>
-    <div class="mid"><button type="button" class="enter" id="enter">היכנסו לאתר</button><button type="button" class="spoilBtn" id="priceBtn">מה אפשר לקנות ובכמה? &#128176;</button><button type="button" class="spoilBtn" id="spoilBtn">רוצים ספויילרים לדומסדיי? &#128521;</button></div>
+    <div class="mid"><button type="button" class="enter" id="enter">היכנסו לאתר</button><button type="button" class="spoilBtn" id="spoilBtn">רוצים ספויילרים לדומסדיי? &#128521;</button></div>
     <button type="button" class="logo pill" id="toAbout" aria-label="Marketly, אודות">
       <svg viewBox="0 0 160 160" aria-hidden="true"><rect width="160" height="160" rx="36" fill="#1F5FD6"/><g transform="translate(20 20) scale(5)"><path d="M2 3h3l2.6 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 8H21L18.9 15.6Q18.6 16.5 17.5 16.5H9.8Q8.9 16.5 8.6 15.5Z" fill="#FFFFFF"/><g stroke="#1F5FD6" stroke-width="1.3" stroke-linecap="round"><line x1="10.5" y1="10.2" x2="10.5" y2="14.3"/><line x1="13.5" y1="10.2" x2="13.5" y2="14.3"/><line x1="16.5" y1="10.2" x2="16.5" y2="14.3"/></g><circle cx="9" cy="20" r="2" fill="#FFFFFF"/><circle cx="18" cy="20" r="2" fill="#FFFFFF"/></g></svg>
       <span>Marketly</span>
@@ -728,7 +728,7 @@ var SAMPLES=[
 
 /* ---------- מסד נתונים (Supabase) ---------- */
 var SUPA_URL="https://pptnlrrbkepdlryyewfn.supabase.co",SUPA_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBwdG5scnJia2VwZGxyeXlld2ZuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MDA4MjUsImV4cCI6MjExMTE3NjgyNX0.7CGRTALdDS-m4UElksIYFBi8EDtWe1ya5__D9-ma6Mk";
-var BUILD="b119";
+var BUILD="b120";
 (function(){try{fetch(location.pathname+"?nc="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var BUILD="([^"]+)"/);if(m&&m[1]!==BUILD&&sessionStorage.getItem("mk_rl")!==m[1]){sessionStorage.setItem("mk_rl",m[1]);location.reload()}}).catch(function(){})}catch(e){}})();
 var products=[],loaded=false,loadErr=false,loadTry=0,CODE="",ROLE_="";
 function rpc(fn,args){
@@ -951,7 +951,7 @@ $("enter").addEventListener("click",function(){show("shop")});
 $("toAbout").addEventListener("click",function(){show("about")});$("spoilBtn").addEventListener("click",function(){show("spoil")});$("backSpoil").addEventListener("click",function(){show("landing")});
 var PRCMP={"1795629735867":{p:79,w:"באג",u:"https://www.bug.co.il/brand/book/minecraft/second/children/book",t:"הספר החדש"},"1795620538914":{p:36.26,w:"Temu",t:"דגם דומה של אופני הרים ממתכת"},"1795718713908":[{p:29.99,cur:"$",w:"Kohl's (ארה\"ב)",u:"https://www.kohls.com/product/prd-8314896/youth-new-era-royal-golden-state-warriors-9forty-a-frame-adjustable-hat.jsp",t:"כובע דומה של New Era לילדים"},{p:70,w:"מחיר הרכישה המקורי שלנו",t:"הכובע חדש, בקירוב",o:1}]};
 function prRender(){var h="";(products||[]).filter(function(x){return x.status!=="pending"&&!x.sold}).forEach(function(x){var cs=PRCMP[String(x.id)]||[],g="";if(!Array.isArray(cs))cs=[cs];cs.forEach(function(c){if(c.cur||c.o||c.p>effPrice(x)){g+='<div class="prG">'+esc(c.t)+(c.o?': ':' בגוגל: ')+'<s>'+(c.cur||'₪')+esc(c.p)+'</s> ('+(c.u?'<a href="'+esc(c.u)+'" target="_blank" rel="noopener">'+esc(c.w)+'</a>':esc(c.w))+')'+(c.o?'':' *')+'</div>'}});h+='<div class="prItem"><b>'+esc(x.name)+'</b><div class="prMine">'+priceHtml(x)+'</div>'+g+'</div>'});$("prList").innerHTML=h||'<p class="prSub">אין מוצרים כרגע</p>'}
-$("priceBtn").addEventListener("click",function(){prRender();show("prices")});$("backPrices").addEventListener("click",function(){show("landing")});
+$("backPrices").addEventListener("click",function(){show("landing")});
 $("toLanding").addEventListener("click",function(){show("landing")});
 $("backShop").addEventListener("click",function(){show("landing")});
 $("backAbout").addEventListener("click",function(){show("landing")});
