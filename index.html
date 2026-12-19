@@ -728,7 +728,7 @@ var SAMPLES=[
 
 /* ---------- מסד נתונים (Supabase) ---------- */
 var SUPA_URL="https://pptnlrrbkepdlryyewfn.supabase.co",SUPA_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBwdG5scnJia2VwZGxyeXlld2ZuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MDA4MjUsImV4cCI6MjExMTE3NjgyNX0.7CGRTALdDS-m4UElksIYFBi8EDtWe1ya5__D9-ma6Mk";
-var BUILD="b117";
+var BUILD="b118";
 (function(){try{fetch(location.pathname+"?nc="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var BUILD="([^"]+)"/);if(m&&m[1]!==BUILD&&sessionStorage.getItem("mk_rl")!==m[1]){sessionStorage.setItem("mk_rl",m[1]);location.reload()}}).catch(function(){})}catch(e){}})();
 var products=[],loaded=false,loadErr=false,loadTry=0,CODE="",ROLE_="";
 function rpc(fn,args){
@@ -949,8 +949,8 @@ function show(name){
 }
 $("enter").addEventListener("click",function(){show("shop")});
 $("toAbout").addEventListener("click",function(){show("about")});$("spoilBtn").addEventListener("click",function(){show("spoil")});$("backSpoil").addEventListener("click",function(){show("landing")});
-var PRCMP={"1795629735867":{p:79,w:"באג",u:"https://www.bug.co.il/brand/book/minecraft/second/children/book",t:"הספר החדש"},"1795620538914":{p:36.26,w:"Temu",t:"דגם דומה של אופני הרים ממתכת"}};
-function prRender(){var h="";(products||[]).filter(function(x){return x.status!=="pending"&&!x.sold}).forEach(function(x){var c=PRCMP[String(x.id)],g="";if(c&&c.p>effPrice(x)){g='<div class="prG">'+esc(c.t)+' בגוגל: <s>₪'+esc(c.p)+'</s> ('+(c.u?'<a href="'+esc(c.u)+'" target="_blank" rel="noopener">'+esc(c.w)+'</a>':esc(c.w))+') *</div>'}h+='<div class="prItem"><b>'+esc(x.name)+'</b><div class="prMine">'+priceHtml(x)+'</div>'+g+'</div>'});$("prList").innerHTML=h||'<p class="prSub">אין מוצרים כרגע</p>'}
+var PRCMP={"1795629735867":{p:79,w:"באג",u:"https://www.bug.co.il/brand/book/minecraft/second/children/book",t:"הספר החדש"},"1795620538914":{p:36.26,w:"Temu",t:"דגם דומה של אופני הרים ממתכת"},"1795718713908":{p:29.99,cur:"$",w:"Kohl's (ארה\"ב)",u:"https://www.kohls.com/product/prd-8314896/youth-new-era-royal-golden-state-warriors-9forty-a-frame-adjustable-hat.jsp",t:"כובע דומה של New Era לילדים"}};
+function prRender(){var h="";(products||[]).filter(function(x){return x.status!=="pending"&&!x.sold}).forEach(function(x){var c=PRCMP[String(x.id)],g="";if(c&&(c.cur||c.p>effPrice(x))){g='<div class="prG">'+esc(c.t)+' בגוגל: <s>'+(c.cur||'₪')+esc(c.p)+'</s> ('+(c.u?'<a href="'+esc(c.u)+'" target="_blank" rel="noopener">'+esc(c.w)+'</a>':esc(c.w))+') *</div>'}h+='<div class="prItem"><b>'+esc(x.name)+'</b><div class="prMine">'+priceHtml(x)+'</div>'+g+'</div>'});$("prList").innerHTML=h||'<p class="prSub">אין מוצרים כרגע</p>'}
 $("priceBtn").addEventListener("click",function(){prRender();show("prices")});$("backPrices").addEventListener("click",function(){show("landing")});
 $("toLanding").addEventListener("click",function(){show("landing")});
 $("backShop").addEventListener("click",function(){show("landing")});
