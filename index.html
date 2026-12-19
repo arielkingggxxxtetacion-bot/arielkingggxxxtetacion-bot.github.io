@@ -703,7 +703,7 @@ var SAMPLES=[
 
 /* ---------- מסד נתונים (Supabase) ---------- */
 var SUPA_URL="https://pptnlrrbkepdlryyewfn.supabase.co",SUPA_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBwdG5scnJia2VwZGxyeXlld2ZuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MDA4MjUsImV4cCI6MjExMTE3NjgyNX0.7CGRTALdDS-m4UElksIYFBi8EDtWe1ya5__D9-ma6Mk";
-var BUILD="b112";
+var BUILD="b113";
 (function(){try{fetch(location.pathname+"?nc="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var BUILD="([^"]+)"/);if(m&&m[1]!==BUILD&&sessionStorage.getItem("mk_rl")!==m[1]){sessionStorage.setItem("mk_rl",m[1]);location.reload()}}).catch(function(){})}catch(e){}})();
 var products=[],loaded=false,loadErr=false,loadTry=0,CODE="",ROLE_="";
 function rpc(fn,args){
@@ -767,6 +767,7 @@ function dmFx(btn){
 }
 function doomGo(){
   if(!document.body.classList.contains("doomon"))return;
+  try{if(SND_ON){if(!window.dmAud){dmAud=new Audio("dm/doom.mp3")}dmAud.currentTime=0;var pp=dmAud.play();if(pp&&pp.catch)pp.catch(function(){})}}catch(e){}
   var f=document.createElement("div");f.id="dmflash";document.body.appendChild(f);setTimeout(function(){if(f.parentNode)f.parentNode.removeChild(f)},1700);
   var b=$("orderBtn");b.classList.add("dmgo");setTimeout(function(){b.classList.remove("dmgo")},1800);
   try{if(navigator.vibrate)navigator.vibrate([80,40,80,40,200])}catch(e){}
