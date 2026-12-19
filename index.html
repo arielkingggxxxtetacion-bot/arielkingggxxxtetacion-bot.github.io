@@ -688,7 +688,7 @@ var SAMPLES=[
 
 /* ---------- מסד נתונים (Supabase) ---------- */
 var SUPA_URL="https://pptnlrrbkepdlryyewfn.supabase.co",SUPA_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBwdG5scnJia2VwZGxyeXlld2ZuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MDA4MjUsImV4cCI6MjExMTE3NjgyNX0.7CGRTALdDS-m4UElksIYFBi8EDtWe1ya5__D9-ma6Mk";
-var BUILD="b103";
+var BUILD="b104";
 (function(){try{fetch(location.pathname+"?nc="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var BUILD="([^"]+)"/);if(m&&m[1]!==BUILD&&sessionStorage.getItem("mk_rl")!==m[1]){sessionStorage.setItem("mk_rl",m[1]);location.reload()}}).catch(function(){})}catch(e){}})();
 var products=[],loaded=false,loadErr=false,loadTry=0,CODE="",ROLE_="";
 function rpc(fn,args){
@@ -739,15 +739,7 @@ function bfInfo(){
 }
 var DOMD=false;
 function doomMake(){if(DOMD)return;var bg=$("doomBg");if(!bg)return;DOMD=true;for(var i=0;i<34;i++){var p=document.createElement("i");p.className="dp";p.style.setProperty("--x",(Math.random()*100)+"%");p.style.setProperty("--s",(3+Math.random()*7)+"px");p.style.setProperty("--t",(5+Math.random()*7)+"s");p.style.setProperty("--d",(-Math.random()*10)+"s");p.style.setProperty("--dx",((Math.random()*80)-40)+"px");bg.appendChild(p)}}
-function doomSound(){
-  if(!SND_ON)return;var a=ac();if(!a)return;var T=a.currentTime,M=a.createGain();M.gain.value=.9;M.connect(a.destination);
-  var lp=a.createBiquadFilter();lp.type="lowpass";lp.frequency.setValueAtTime(180,T);lp.frequency.exponentialRampToValueAtTime(1400,T+3.6);lp.connect(M);
-  [0,7,-9].forEach(function(dt,i){var o=a.createOscillator(),g=a.createGain();o.type="sawtooth";o.frequency.setValueAtTime(46+dt*.3,T);o.frequency.exponentialRampToValueAtTime(92+dt*.3,T+3.6);g.gain.setValueAtTime(.0001,T);g.gain.exponentialRampToValueAtTime(.16,T+3);g.gain.exponentialRampToValueAtTime(.0001,T+4.4);o.connect(g);g.connect(lp);o.start(T);o.stop(T+4.5)});
-  var o2=a.createOscillator(),g2=a.createGain();o2.type="sine";o2.frequency.setValueAtTime(30,T);o2.frequency.linearRampToValueAtTime(48,T+3.6);g2.gain.setValueAtTime(.0001,T);g2.gain.exponentialRampToValueAtTime(.5,T+3.2);g2.gain.exponentialRampToValueAtTime(.0001,T+4.4);o2.connect(g2);g2.connect(M);o2.start(T);o2.stop(T+4.5);
-  [0,1.2,2.2,2.9,3.4].forEach(function(t,i){var o=a.createOscillator(),g=a.createGain();o.type="sine";o.frequency.setValueAtTime(95-i*6,T+t);o.frequency.exponentialRampToValueAtTime(26,T+t+.9);g.gain.setValueAtTime(.0001,T+t);g.gain.exponentialRampToValueAtTime(.8,T+t+.02);g.gain.exponentialRampToValueAtTime(.0001,T+t+1);o.connect(g);g.connect(M);o.start(T+t);o.stop(T+t+1.05)});
-  try{var n=a.createBuffer(1,a.sampleRate*4,a.sampleRate),d=n.getChannelData(0);for(var k=0;k<d.length;k++)d[k]=Math.random()*2-1;var ns=a.createBufferSource();ns.buffer=n;var bp=a.createBiquadFilter();bp.type="bandpass";bp.Q.value=3;bp.frequency.setValueAtTime(200,T);bp.frequency.exponentialRampToValueAtTime(3200,T+3.5);var ng=a.createGain();ng.gain.setValueAtTime(.0001,T);ng.gain.exponentialRampToValueAtTime(.35,T+3.4);ng.gain.exponentialRampToValueAtTime(.0001,T+3.9);ns.connect(bp);bp.connect(ng);ng.connect(M);ns.start(T);ns.stop(T+4)}catch(e){}
-  try{if(window.speechSynthesis){var u=new SpeechSynthesisUtterance("משהו בא. משהו שאי אפשר לעצור.");u.lang="he-IL";u.pitch=0;u.rate=.62;u.volume=1;setTimeout(function(){try{speechSynthesis.speak(u)}catch(e){}},700)}}catch(e){}
-}
+function doomSound(){}
 function doomGo(){
   if(!document.body.classList.contains("doomon"))return;
   doomSound();var f=document.createElement("div");f.id="dmflash";document.body.appendChild(f);setTimeout(function(){if(f.parentNode)f.parentNode.removeChild(f)},1700);
