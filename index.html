@@ -658,11 +658,7 @@ var SAMPLES=[
 
 /* ---------- מסד נתונים (Supabase) ---------- */
 var SUPA_URL="https://pptnlrrbkepdlryyewfn.supabase.co",SUPA_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBwdG5scnJia2VwZGxyeXlld2ZuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MDA4MjUsImV4cCI6MjExMTE3NjgyNX0.7CGRTALdDS-m4UElksIYFBi8EDtWe1ya5__D9-ma6Mk";
-<<<<<<< HEAD
-var BUILD="b104";
-=======
-var BUILD="b104";
->>>>>>> parent of f7ea509 (Doomsday theme: green energy banner, background, order button + trailer-style sound)
+var BUILD="b105";
 (function(){try{fetch(location.pathname+"?nc="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var BUILD="([^"]+)"/);if(m&&m[1]!==BUILD&&sessionStorage.getItem("mk_rl")!==m[1]){sessionStorage.setItem("mk_rl",m[1]);location.reload()}}).catch(function(){})}catch(e){}})();
 var products=[],loaded=false,loadErr=false,loadTry=0,CODE="",ROLE_="";
 function rpc(fn,args){
@@ -711,18 +707,6 @@ function bfInfo(){
   if(soon){var a=soon.from.split("-");return {mode:"soon",top:soon.title,big:(+a[2])+"."+(+a[1]),sub:soon.pct+"% הנחה על כל האתר",t:jlMid(soon.from,0),lab:"מתחיל בעוד"}}
   return null;
 }
-<<<<<<< HEAD
-var DOMD=false;
-function doomMake(){if(DOMD)return;var bg=$("doomBg");if(!bg)return;DOMD=true;for(var i=0;i<34;i++){var p=document.createElement("i");p.className="dp";p.style.setProperty("--x",(Math.random()*100)+"%");p.style.setProperty("--s",(3+Math.random()*7)+"px");p.style.setProperty("--t",(5+Math.random()*7)+"s");p.style.setProperty("--d",(-Math.random()*10)+"s");p.style.setProperty("--dx",((Math.random()*80)-40)+"px");bg.appendChild(p)}}
-function doomSound(){}
-function doomGo(){
-  if(!document.body.classList.contains("doomon"))return;
-  doomSound();var f=document.createElement("div");f.id="dmflash";document.body.appendChild(f);setTimeout(function(){if(f.parentNode)f.parentNode.removeChild(f)},1700);
-  var b=$("orderBtn");b.classList.add("dmgo");setTimeout(function(){b.classList.remove("dmgo")},1600);
-  try{if(navigator.vibrate)navigator.vibrate([80,40,80,40,200])}catch(e){}
-}
-=======
->>>>>>> parent of f7ea509 (Doomsday theme: green energy banner, background, order button + trailer-style sound)
 var SUFD=false;
 function sufMake(){if(SUFD)return;var bg=$("sufBg");if(!bg)return;SUFD=true;for(var i=0;i<24;i++){var s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("class","sf");s.setAttribute("viewBox","0 0 100 80");var u=document.createElementNS("http://www.w3.org/2000/svg","use");u.setAttributeNS("http://www.w3.org/1999/xlink","href","#sufSym");u.setAttribute("href","#sufSym");s.appendChild(u);var z=46+Math.random()*52;s.style.setProperty("--x",(Math.random()*92-4)+"%");s.style.setProperty("--s",z+"px");s.style.setProperty("--t",(9+Math.random()*9).toFixed(1)+"s");s.style.setProperty("--d",(-Math.random()*16).toFixed(1)+"s");s.style.setProperty("--dx",(Math.random()*120-60).toFixed(0)+"px");var r=Math.random()*60-30;s.style.setProperty("--r0",r+"deg");s.style.setProperty("--r1",(r+(Math.random()<.5?-1:1)*(120+Math.random()*200))+"deg");bg.appendChild(s)}}
 function updateBanner(){
