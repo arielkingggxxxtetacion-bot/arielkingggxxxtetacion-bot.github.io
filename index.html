@@ -9,7 +9,7 @@ html,body{margin:0;min-height:100%;background:#FFFFFF;color-scheme:light}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#0F1B33}
 button,input,select,textarea{font-family:inherit}
 [hidden]{display:none !important}
-#shop,#about,#product,#admin,#checkout,#calendar,#spoil{display:none}
+#shop,#about,#product,#admin,#checkout,#calendar,#spoil,#prices{display:none}
 
 #landing{position:relative;width:100%;height:100vh;height:100dvh;min-height:520px;overflow:hidden;background:#EAF0FB}
 #bgc{position:absolute;top:0;left:0;width:100%;height:100%;display:block}
@@ -281,7 +281,7 @@ body.doomon #orderBtn.dmgo{animation:dmshake .5s linear 3}
 
 #about{min-height:100vh;background:#FFFFFF}
 .spoilBtn{display:none}
-body.doomon .mid{flex-direction:column;gap:44px}
+body.doomon .mid{flex-direction:column;gap:30px}
 body.doomon .spoilBtn{display:block;min-height:44px;padding:0 16px;max-width:92vw;border-radius:14px;border:1.5px solid #7CFF9E;background:rgba(2,16,8,.7);color:#CFFFDB;font-size:16px;font-weight:700;text-shadow:0 0 8px #39FF6A;box-shadow:0 0 16px rgba(57,255,106,.5)}
 #spoil{min-height:100vh;background:radial-gradient(ellipse at 50% 35%,rgba(40,255,110,.45),rgba(10,120,50,.3) 40%,transparent 70%),linear-gradient(180deg,#010503,#04180a 60%,#062a12);color:#fff;text-align:center}
 #spoil .spIn{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px 24px;box-sizing:border-box}
@@ -290,6 +290,18 @@ body.doomon .spoilBtn{display:block;min-height:44px;padding:0 16px;max-width:92v
 #spoil h1{font-size:40px;margin:14px 0 6px;color:#fff;text-shadow:0 0 10px #39FF6A,0 0 28px #39FF6A}
 #spoil p{font-size:22px;margin:6px 0;color:#CFFFDB;line-height:1.4}
 #spoil p.spB{font-size:28px;font-weight:800;color:#7CFF9E;text-shadow:0 0 12px #39FF6A;margin-top:14px}
+#prices{min-height:100vh;background:radial-gradient(ellipse at 50% 0%,rgba(40,255,110,.35),transparent 60%),linear-gradient(180deg,#010503,#04180a 70%,#062a12);color:#fff}
+#prices .prIn{padding:70px 16px 40px;max-width:560px;margin:0 auto}
+#prices h1{font-size:32px;margin:0 0 6px;text-align:center;text-shadow:0 0 10px #39FF6A,0 0 24px #39FF6A}
+#prices .prSub{text-align:center;color:#CFFFDB;margin:0 0 20px;font-size:16px}
+.prItem{background:rgba(2,16,8,.75);border:1.5px solid #39FF6A66;border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 0 14px rgba(57,255,106,.2)}
+.prItem b{display:block;font-size:18px;color:#fff}
+.prMine{margin-top:6px;font-size:22px;font-weight:800;color:#7CFF9E;text-shadow:0 0 8px #39FF6A}
+.prG{margin-top:8px;padding-top:8px;border-top:1px dashed #39FF6A55;color:#CFFFDB;font-size:15px}
+.prG a{color:#7CFF9E}
+.prG s{opacity:.8}
+#prices .prNote{font-size:12px;opacity:.7;text-align:center;margin-top:16px}
+#prices .backFloat{background:#02100a;color:#7CFF9E;border-color:#7CFF9E}
 #spoil .backFloat{background:#02100a;color:#7CFF9E;border-color:#7CFF9E}
 .aboutTop{display:flex;flex-direction:column;align-items:center;padding:56px 20px 40px;direction:ltr}
 .aboutTop svg{width:min(62vw,280px);height:auto;display:block}
@@ -459,7 +471,7 @@ body.doomon .spoilBtn{display:block;min-height:44px;padding:0 16px;max-width:92v
       <p>חלום שמתגשם</p>
       <button type="button" class="shareUp" id="shareOpen" aria-label="הזמינו חברים">&#8592;</button>
     </div>
-    <div class="mid"><button type="button" class="enter" id="enter">היכנסו לאתר</button><button type="button" class="spoilBtn" id="spoilBtn">רוצים ספויילרים לדומסדיי? &#128521;</button></div>
+    <div class="mid"><button type="button" class="enter" id="enter">היכנסו לאתר</button><button type="button" class="spoilBtn" id="priceBtn">מה אפשר לקנות ובכמה? &#128176;</button><button type="button" class="spoilBtn" id="spoilBtn">רוצים ספויילרים לדומסדיי? &#128521;</button></div>
     <button type="button" class="logo pill" id="toAbout" aria-label="Marketly, אודות">
       <svg viewBox="0 0 160 160" aria-hidden="true"><rect width="160" height="160" rx="36" fill="#1F5FD6"/><g transform="translate(20 20) scale(5)"><path d="M2 3h3l2.6 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 8H21L18.9 15.6Q18.6 16.5 17.5 16.5H9.8Q8.9 16.5 8.6 15.5Z" fill="#FFFFFF"/><g stroke="#1F5FD6" stroke-width="1.3" stroke-linecap="round"><line x1="10.5" y1="10.2" x2="10.5" y2="14.3"/><line x1="13.5" y1="10.2" x2="13.5" y2="14.3"/><line x1="16.5" y1="10.2" x2="16.5" y2="14.3"/></g><circle cx="9" cy="20" r="2" fill="#FFFFFF"/><circle cx="18" cy="20" r="2" fill="#FFFFFF"/></g></svg>
       <span>Marketly</span>
@@ -501,6 +513,7 @@ body.doomon .spoilBtn{display:block;min-height:44px;padding:0 16px;max-width:92v
   </main>
 </div>
 
+<div id="prices"><div class="prIn"><h1>מה יש ובכמה?</h1><p class="prSub">המחירים שלנו, ולידם דגמים דומים שמצאנו בגוגל</p><div id="prList"></div><p class="prNote">* דגמים דומים, לא בהכרח זהים. המחירים נבדקו ב-19.12.2026 וייתכנו שינויים.</p></div><button type="button" class="backBtn backFloat" id="backPrices">חזרה</button></div>
 <div id="spoil"><div class="spIn"><div class="spEmo">&#129325;</div><h1>נו, תחכו!</h1><p>כדאי לכם להיות מופתעים.</p><p class="spB">זה שווה את זה! &#128154;</p></div><button type="button" class="backBtn backFloat" id="backSpoil">חזרה</button></div>
 <div id="about">
   <div class="bfland2" aria-hidden="true"><div class="bfstk big a1"><small>BLACK</small><span class="bflpp">-50%</span></div><div class="bfstk big a2"><small>FRIDAY</small><span>SALE</span></div><div class="bfbar">BLACK FRIDAY ★ <span class="bflp">50</span>% OFF ★ ALL SITE</div></div>
@@ -715,7 +728,7 @@ var SAMPLES=[
 
 /* ---------- מסד נתונים (Supabase) ---------- */
 var SUPA_URL="https://pptnlrrbkepdlryyewfn.supabase.co",SUPA_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBwdG5scnJia2VwZGxyeXlld2ZuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MDA4MjUsImV4cCI6MjExMTE3NjgyNX0.7CGRTALdDS-m4UElksIYFBi8EDtWe1ya5__D9-ma6Mk";
-var BUILD="b116";
+var BUILD="b117";
 (function(){try{fetch(location.pathname+"?nc="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var BUILD="([^"]+)"/);if(m&&m[1]!==BUILD&&sessionStorage.getItem("mk_rl")!==m[1]){sessionStorage.setItem("mk_rl",m[1]);location.reload()}}).catch(function(){})}catch(e){}})();
 var products=[],loaded=false,loadErr=false,loadTry=0,CODE="",ROLE_="";
 function rpc(fn,args){
@@ -925,7 +938,7 @@ document.addEventListener("click",function(e){
   if(t.closest(".heart"))return;
   if(t.closest("button,a,.card,.thumb,.chips,[role=button]"))sfx("click");
 },true);
-var VIEWS=["landing","shop","about","product","admin","checkout","calendar","spoil"];
+var VIEWS=["landing","shop","about","product","admin","checkout","calendar","spoil","prices"];
 function show(name){
   if(name==="shop")renderShop();
   var was=VIEWS.filter(function(v){return $(v).style.display==="block"})[0];
@@ -936,6 +949,9 @@ function show(name){
 }
 $("enter").addEventListener("click",function(){show("shop")});
 $("toAbout").addEventListener("click",function(){show("about")});$("spoilBtn").addEventListener("click",function(){show("spoil")});$("backSpoil").addEventListener("click",function(){show("landing")});
+var PRCMP={"1795629735867":{p:79,w:"באג",u:"https://www.bug.co.il/brand/book/minecraft/second/children/book",t:"הספר החדש"},"1795620538914":{p:36.26,w:"Temu",t:"דגם דומה של אופני הרים ממתכת"}};
+function prRender(){var h="";(products||[]).filter(function(x){return x.status!=="pending"&&!x.sold}).forEach(function(x){var c=PRCMP[String(x.id)],g="";if(c&&c.p>effPrice(x)){g='<div class="prG">'+esc(c.t)+' בגוגל: <s>₪'+esc(c.p)+'</s> ('+(c.u?'<a href="'+esc(c.u)+'" target="_blank" rel="noopener">'+esc(c.w)+'</a>':esc(c.w))+') *</div>'}h+='<div class="prItem"><b>'+esc(x.name)+'</b><div class="prMine">'+priceHtml(x)+'</div>'+g+'</div>'});$("prList").innerHTML=h||'<p class="prSub">אין מוצרים כרגע</p>'}
+$("priceBtn").addEventListener("click",function(){prRender();show("prices")});$("backPrices").addEventListener("click",function(){show("landing")});
 $("toLanding").addEventListener("click",function(){show("landing")});
 $("backShop").addEventListener("click",function(){show("landing")});
 $("backAbout").addEventListener("click",function(){show("landing")});
