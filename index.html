@@ -224,7 +224,7 @@ body.bdon .enter{margin-top:176px}
 #bf.hnk b{color:#fff;text-shadow:0 0 12px rgba(255,255,255,.5)}
 #bf.hnk em{border-top-color:rgba(255,255,255,.45);color:#FFE27A}
 
-#bf .dmsvg{display:none;position:absolute;left:8px;top:8px;width:46px;height:92px;overflow:visible;animation:dmfl 2.6s steps(1) infinite}
+#bf .dmsvg{display:none;position:absolute;left:4px;top:50%;width:auto;height:96px;transform:translateY(-50%);mix-blend-mode:screen;filter:drop-shadow(0 0 8px #39FF6A);animation:dmfl 2.6s steps(1) infinite}
 @keyframes dmfl{0%,100%{opacity:1}8%{opacity:.35}10%{opacity:1}52%{opacity:1}54%{opacity:.2}57%{opacity:1}}
 #bf.doom .dmsvg{display:block}
 #bf.doom{top:47%;max-width:240px;padding:14px 14px 10px 62px;background:radial-gradient(ellipse at 20% 50%,rgba(60,255,120,.38),transparent 62%),linear-gradient(160deg,#020a05,#06200e 55%,#0a3a18);border-color:#39FF6A;color:#fff;overflow:hidden;box-shadow:0 0 0 1px #0b5a25,0 0 26px rgba(57,255,106,.65),0 0 60px rgba(57,255,106,.35),inset 0 0 30px rgba(57,255,106,.3);animation:dmglow 2.2s ease-in-out infinite}
@@ -434,7 +434,7 @@ body.doomon #orderBtn.dmgo{animation:dmshake .5s linear 3}
   <div class="bfland" aria-hidden="true"><div class="bfrib r2">-<span class="bflp">50</span>%</div><div class="bfstk big b2"><small>FRIDAY</small><span class="bflpp">SALE</span></div></div>
   <canvas id="bgc" width="52" height="82" aria-hidden="true"></canvas>
   <div class="veil"></div>
-  <div id="doomBg" aria-hidden="true"><div class="nb"></div><div class="nb nb2"></div><svg class="dl" viewBox="0 0 400 800" preserveAspectRatio="none"><polyline class="bolt" points="60,0 90,120 55,170 110,300 70,350 130,520" style="animation-delay:.3s"/><polyline class="bolt" points="340,0 300,140 335,200 280,330 320,380 260,560" style="animation-delay:2.1s"/><polyline class="bolt" points="200,0 215,90 180,150 205,260" style="animation-delay:3.7s"/></svg></div>
+  <div id="doomBg" aria-hidden="true"><div class="nb"></div><div class="nb nb2"></div></div>
   <div id="sufBg" aria-hidden="true"><svg width="0" height="0" style="position:absolute"><defs>
 <radialGradient id="sfB" cx=".4" cy=".35" r=".85"><stop offset="0" stop-color="#F2BE78"/><stop offset=".55" stop-color="#D98A3C"/><stop offset="1" stop-color="#8E4513"/></radialGradient>
 <linearGradient id="sfBand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE3B6"/><stop offset="1" stop-color="#EDBE7C"/></linearGradient>
@@ -551,7 +551,7 @@ body.doomon #orderBtn.dmgo{animation:dmshake .5s linear 3}
   </main>
 </div>
 
-<div id="bf" aria-label="מבצע"><svg class="dmsvg" viewBox="0 0 60 120" aria-hidden="true"><defs><filter id="dmg" x="-60%" y="-30%" width="220%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g filter="url(#dmg)" fill="none" stroke="#7CFF9E" stroke-linecap="round" stroke-linejoin="round"><polyline points="34,4 20,34 32,38 14,70 26,74 10,114" stroke-width="3.2"/><polyline points="20,34 8,44 14,58" stroke-width="1.8" opacity=".8"/><polyline points="32,38 46,48 40,62" stroke-width="1.8" opacity=".8"/></g><polyline points="34,4 20,34 32,38 14,70 26,74 10,114" fill="none" stroke="#fff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="bdsvg" viewBox="0 0 120 100" aria-hidden="true"><defs>
+<div id="bf" aria-label="מבצע"><img class="dmsvg" src="dm/e1.png" alt="" aria-hidden="true"><svg class="bdsvg" viewBox="0 0 120 100" aria-hidden="true"><defs>
 <linearGradient id="cS" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3A1A0B"/><stop offset=".3" stop-color="#7A421E"/><stop offset=".55" stop-color="#8C5226"/><stop offset="1" stop-color="#2E1408"/></linearGradient>
 <linearGradient id="cG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5A2A12"/><stop offset=".5" stop-color="#3A1A0B"/><stop offset="1" stop-color="#26110A"/></linearGradient>
 <linearGradient id="cF" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E6C9D2"/><stop offset=".35" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E2BECB"/></linearGradient>
@@ -703,7 +703,7 @@ var SAMPLES=[
 
 /* ---------- מסד נתונים (Supabase) ---------- */
 var SUPA_URL="https://pptnlrrbkepdlryyewfn.supabase.co",SUPA_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBwdG5scnJia2VwZGxyeXlld2ZuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MDA4MjUsImV4cCI6MjExMTE3NjgyNX0.7CGRTALdDS-m4UElksIYFBi8EDtWe1ya5__D9-ma6Mk";
-var BUILD="b108";
+var BUILD="b109";
 (function(){try{fetch(location.pathname+"?nc="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var BUILD="([^"]+)"/);if(m&&m[1]!==BUILD&&sessionStorage.getItem("mk_rl")!==m[1]){sessionStorage.setItem("mk_rl",m[1]);location.reload()}}).catch(function(){})}catch(e){}})();
 var products=[],loaded=false,loadErr=false,loadTry=0,CODE="",ROLE_="";
 function rpc(fn,args){
