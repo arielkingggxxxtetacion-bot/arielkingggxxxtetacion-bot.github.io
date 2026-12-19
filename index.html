@@ -227,7 +227,7 @@ body.bdon .enter{margin-top:176px}
 #bf .dmsvg{display:none;position:absolute;left:4px;top:50%;width:auto;height:96px;transform:translateY(-50%);mix-blend-mode:screen;filter:drop-shadow(0 0 8px #39FF6A);animation:dmfl 2.6s steps(1) infinite}
 @keyframes dmfl{0%,100%{opacity:1}8%{opacity:.35}10%{opacity:1}52%{opacity:1}54%{opacity:.2}57%{opacity:1}}
 #bf.doom .dmsvg{display:block}
-#bf.doom{top:47%;max-width:240px;padding:14px 14px 10px 62px;background:radial-gradient(ellipse at 20% 50%,rgba(60,255,120,.38),transparent 62%),linear-gradient(160deg,#020a05,#06200e 55%,#0a3a18);border-color:#39FF6A;color:#fff;overflow:hidden;box-shadow:0 0 0 1px #0b5a25,0 0 26px rgba(57,255,106,.65),0 0 60px rgba(57,255,106,.35),inset 0 0 30px rgba(57,255,106,.3);animation:dmglow 2.2s ease-in-out infinite}
+#bf.doom{top:47%;max-width:240px;padding:14px 16px 10px 16px;background:radial-gradient(ellipse at 20% 50%,rgba(60,255,120,.38),transparent 62%),linear-gradient(160deg,#020a05,#06200e 55%,#0a3a18);border-color:#39FF6A;color:#fff;overflow:hidden;box-shadow:0 0 0 1px #0b5a25,0 0 26px rgba(57,255,106,.65),0 0 60px rgba(57,255,106,.35),inset 0 0 30px rgba(57,255,106,.3);animation:dmglow 2.2s ease-in-out infinite}
 @keyframes dmglow{0%,100%{box-shadow:0 0 0 1px #0b5a25,0 0 20px rgba(57,255,106,.5),0 0 46px rgba(57,255,106,.25),inset 0 0 22px rgba(57,255,106,.25)}50%{box-shadow:0 0 0 1px #0b5a25,0 0 34px rgba(57,255,106,.9),0 0 80px rgba(57,255,106,.5),inset 0 0 38px rgba(57,255,106,.45)}}
 #bf.doom::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(160,255,190,.35),transparent);transform:skewX(-18deg);animation:dmsw 3.2s ease-in-out infinite}
 @keyframes dmsw{0%{left:-60%}60%,100%{left:130%}}
@@ -551,7 +551,7 @@ body.doomon #orderBtn.dmgo{animation:dmshake .5s linear 3}
   </main>
 </div>
 
-<div id="bf" aria-label="מבצע"><img class="dmsvg" src="dm/e1.png" alt="" aria-hidden="true"><svg class="bdsvg" viewBox="0 0 120 100" aria-hidden="true"><defs>
+<div id="bf" aria-label="מבצע"><svg class="bdsvg" viewBox="0 0 120 100" aria-hidden="true"><defs>
 <linearGradient id="cS" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3A1A0B"/><stop offset=".3" stop-color="#7A421E"/><stop offset=".55" stop-color="#8C5226"/><stop offset="1" stop-color="#2E1408"/></linearGradient>
 <linearGradient id="cG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5A2A12"/><stop offset=".5" stop-color="#3A1A0B"/><stop offset="1" stop-color="#26110A"/></linearGradient>
 <linearGradient id="cF" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E6C9D2"/><stop offset=".35" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E2BECB"/></linearGradient>
@@ -703,7 +703,7 @@ var SAMPLES=[
 
 /* ---------- מסד נתונים (Supabase) ---------- */
 var SUPA_URL="https://pptnlrrbkepdlryyewfn.supabase.co",SUPA_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBwdG5scnJia2VwZGxyeXlld2ZuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2MDA4MjUsImV4cCI6MjExMTE3NjgyNX0.7CGRTALdDS-m4UElksIYFBi8EDtWe1ya5__D9-ma6Mk";
-var BUILD="b109";
+var BUILD="b110";
 (function(){try{fetch(location.pathname+"?nc="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/var BUILD="([^"]+)"/);if(m&&m[1]!==BUILD&&sessionStorage.getItem("mk_rl")!==m[1]){sessionStorage.setItem("mk_rl",m[1]);location.reload()}}).catch(function(){})}catch(e){}})();
 var products=[],loaded=false,loadErr=false,loadTry=0,CODE="",ROLE_="";
 function rpc(fn,args){
